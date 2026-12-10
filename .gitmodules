@@ -2,4 +2,4 @@
 	path = Rolldown
 	url = ssh://git@github.com/DependencyCodeEditorLand/Rolldown.git
 	ignore = all
-	branch = Current
+	branch = Integration
