@@ -1,12 +1,300 @@
+<table>
+	<tr>
+		<td colspan="1">
+			<h3 align="center">
+				<picture>
+					<source media="(prefers-color-scheme: dark)" srcset="https://editor.land/Dark/Image/Cargo.svg" />
+					<source media="(prefers-color-scheme: light)" srcset="https://editor.land/Image/Cargo.svg" />
+					<img width="28" alt="" src="https://editor.land/Image/Cargo.svg" />
+				</picture>
+			</h3>
+		</td>
+		<td colspan="3" valign="top">
+			<h3 align="center">
+				Dependency&#x2001;📦
+			</h3>
+		</td>
+	</tr>
+	<tr>
+		<td valign="top" colspan="1">
+			<a href="https://GitHub.Com/DependencyCodeEditorLand/BenchmarkResultsStorage" target="_blank">
+				<picture>
+					<source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/github/last-commit/DependencyCodeEditorLand/BenchmarkResultsStorage?label=Update&color=black&labelColor=black&logoColor=white&logoWidth=0" />
+					<source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/github/last-commit/DependencyCodeEditorLand/BenchmarkResultsStorage?label=Update&color=white&labelColor=white&logoColor=black&logoWidth=0" />
+					<img src="https://img.shields.io/github/last-commit/DependencyCodeEditorLand/BenchmarkResultsStorage?label=Update&color=black&labelColor=black&logoColor=white&logoWidth=0" alt="Update" title="Update" />
+				</picture>
+			</a>
+			<br />
+			<a href="https://GitHub.Com/DependencyCodeEditorLand/BenchmarkResultsStorage" target="_blank">
+				<picture>
+					<source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/github/issues/DependencyCodeEditorLand/BenchmarkResultsStorage?label=Issue&color=black&labelColor=black&logoColor=white&logoWidth=0" />
+					<source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/github/issues/DependencyCodeEditorLand/BenchmarkResultsStorage?label=Issue&color=white&labelColor=white&logoColor=black&logoWidth=0" />
+					<img src="https://img.shields.io/github/issues/DependencyCodeEditorLand/BenchmarkResultsStorage?label=Issue&color=black&labelColor=black&logoColor=white&logoWidth=0" alt="Issue" title="Issue" />
+				</picture>
+			</a>
+			<br />
+		</td>
+		<td valign="top" colspan="1">
+			<a href="https://GitHub.Com/DependencyCodeEditorLand/BenchmarkResultsStorage" target="_blank">
+				<picture>
+					<source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/github/stars/DependencyCodeEditorLand/BenchmarkResultsStorage?style=flat&label=Star&logo=github&color=black&labelColor=black&logoColor=white&logoWidth=0" />
+					<source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/github/stars/DependencyCodeEditorLand/BenchmarkResultsStorage?style=flat&label=Star&logo=github&color=white&labelColor=white&logoColor=black&logoWidth=0" />
+					<img src="https://img.shields.io/github/stars/DependencyCodeEditorLand/BenchmarkResultsStorage?style=flat&label=Star&logo=github&color=black&labelColor=black&logoColor=white&logoWidth=0" alt="Star" />
+				</picture>
+			</a>
+			<br />
+			<a href="https://GitHub.Com/DependencyCodeEditorLand/BenchmarkResultsStorage" target="_blank">
+				<picture>
+					<source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/github/downloads/DependencyCodeEditorLand/BenchmarkResultsStorage/total?label=Download&color=black&labelColor=black&logoColor=white&logoWidth=0" />
+					<source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/github/downloads/DependencyCodeEditorLand/BenchmarkResultsStorage/total?label=Download&color=white&labelColor=white&logoColor=black&logoWidth=0" />
+					<img src="https://img.shields.io/github/downloads/DependencyCodeEditorLand/BenchmarkResultsStorage/total?label=Download&color=black&labelColor=black&logoColor=white&logoWidth=0" alt="Download" title="Download" />
+				</picture>
+			</a>
+			<br />
+			<a href="https://GitHub.Com/DependencyCodeEditorLand/BenchmarkResultsStorage" target="_blank">
+				<b>
+					BenchmarkResultsStorage&#x2001;📦
+				</b>
+			</a>
+		</td>
+		<td valign="top" colspan="1">
+			<a href="https://GitHub.Com/DependencyCodeEditorLand/Metric" target="_blank">
+				<picture>
+					<source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/github/last-commit/DependencyCodeEditorLand/Metric?label=Update&color=black&labelColor=black&logoColor=white&logoWidth=0" />
+					<source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/github/last-commit/DependencyCodeEditorLand/Metric?label=Update&color=white&labelColor=white&logoColor=black&logoWidth=0" />
+					<img src="https://img.shields.io/github/last-commit/DependencyCodeEditorLand/Metric?label=Update&color=black&labelColor=black&logoColor=white&logoWidth=0" alt="Update" title="Update" />
+				</picture>
+			</a>
+			<br />
+			<a href="https://GitHub.Com/DependencyCodeEditorLand/Metric" target="_blank">
+				<picture>
+					<source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/github/issues/DependencyCodeEditorLand/Metric?label=Issue&color=black&labelColor=black&logoColor=white&logoWidth=0" />
+					<source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/github/issues/DependencyCodeEditorLand/Metric?label=Issue&color=white&labelColor=white&logoColor=black&logoWidth=0" />
+					<img src="https://img.shields.io/github/issues/DependencyCodeEditorLand/Metric?label=Issue&color=black&labelColor=black&logoColor=white&logoWidth=0" alt="Issue" title="Issue" />
+				</picture>
+			</a>
+			<br />
+		</td>
+		<td valign="top" colspan="1">
+			<a href="https://GitHub.Com/DependencyCodeEditorLand/Metric" target="_blank">
+				<picture>
+					<source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/github/stars/DependencyCodeEditorLand/Metric?style=flat&label=Star&logo=github&color=black&labelColor=black&logoColor=white&logoWidth=0" />
+					<source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/github/stars/DependencyCodeEditorLand/Metric?style=flat&label=Star&logo=github&color=white&labelColor=white&logoColor=black&logoWidth=0" />
+					<img src="https://img.shields.io/github/stars/DependencyCodeEditorLand/Metric?style=flat&label=Star&logo=github&color=black&labelColor=black&logoColor=white&logoWidth=0" alt="Star" />
+				</picture>
+			</a>
+			<br />
+			<a href="https://GitHub.Com/DependencyCodeEditorLand/Metric" target="_blank">
+				<picture>
+					<source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/github/downloads/DependencyCodeEditorLand/Metric/total?label=Download&color=black&labelColor=black&logoColor=white&logoWidth=0" />
+					<source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/github/downloads/DependencyCodeEditorLand/Metric/total?label=Download&color=white&labelColor=white&logoColor=black&logoWidth=0" />
+					<img src="https://img.shields.io/github/downloads/DependencyCodeEditorLand/Metric/total?label=Download&color=black&labelColor=black&logoColor=white&logoWidth=0" alt="Download" title="Download" />
+				</picture>
+			</a>
+			<br />
+			<a href="https://GitHub.Com/DependencyCodeEditorLand/Metric" target="_blank">
+				<b>
+					Metric&#x2001;📦
+				</b>
+			</a>
+		</td>
+	</tr>
+	<tr>
+		<td valign="top" colspan="1">
+			<a href="https://GitHub.Com/DependencyCodeEditorLand/Rolldown" target="_blank">
+				<picture>
+					<source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/github/last-commit/DependencyCodeEditorLand/Rolldown?label=Update&color=black&labelColor=black&logoColor=white&logoWidth=0" />
+					<source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/github/last-commit/DependencyCodeEditorLand/Rolldown?label=Update&color=white&labelColor=white&logoColor=black&logoWidth=0" />
+					<img src="https://img.shields.io/github/last-commit/DependencyCodeEditorLand/Rolldown?label=Update&color=black&labelColor=black&logoColor=white&logoWidth=0" alt="Update" title="Update" />
+				</picture>
+			</a>
+			<br />
+			<a href="https://GitHub.Com/DependencyCodeEditorLand/Rolldown" target="_blank">
+				<picture>
+					<source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/github/issues/DependencyCodeEditorLand/Rolldown?label=Issue&color=black&labelColor=black&logoColor=white&logoWidth=0" />
+					<source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/github/issues/DependencyCodeEditorLand/Rolldown?label=Issue&color=white&labelColor=white&logoColor=black&logoWidth=0" />
+					<img src="https://img.shields.io/github/issues/DependencyCodeEditorLand/Rolldown?label=Issue&color=black&labelColor=black&logoColor=white&logoWidth=0" alt="Issue" title="Issue" />
+				</picture>
+			</a>
+			<br />
+		</td>
+		<td valign="top" colspan="1">
+			<a href="https://GitHub.Com/DependencyCodeEditorLand/Rolldown" target="_blank">
+				<picture>
+					<source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/github/stars/DependencyCodeEditorLand/Rolldown?style=flat&label=Star&logo=github&color=black&labelColor=black&logoColor=white&logoWidth=0" />
+					<source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/github/stars/DependencyCodeEditorLand/Rolldown?style=flat&label=Star&logo=github&color=white&labelColor=white&logoColor=black&logoWidth=0" />
+					<img src="https://img.shields.io/github/stars/DependencyCodeEditorLand/Rolldown?style=flat&label=Star&logo=github&color=black&labelColor=black&logoColor=white&logoWidth=0" alt="Star" />
+				</picture>
+			</a>
+			<br />
+			<a href="https://GitHub.Com/DependencyCodeEditorLand/Rolldown" target="_blank">
+				<picture>
+					<source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/github/downloads/DependencyCodeEditorLand/Rolldown/total?label=Download&color=black&labelColor=black&logoColor=white&logoWidth=0" />
+					<source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/github/downloads/DependencyCodeEditorLand/Rolldown/total?label=Download&color=white&labelColor=white&logoColor=black&logoWidth=0" />
+					<img src="https://img.shields.io/github/downloads/DependencyCodeEditorLand/Rolldown/total?label=Download&color=black&labelColor=black&logoColor=white&logoWidth=0" alt="Download" title="Download" />
+				</picture>
+			</a>
+			<br />
+			<a href="https://GitHub.Com/DependencyCodeEditorLand/Rolldown" target="_blank">
+				<b>
+					Rolldown&#x2001;📦
+				</b>
+			</a>
+		</td>
+		<td valign="top" colspan="1">
+			<a href="https://GitHub.Com/DependencyCodeEditorLand/RolldownPluginNodePolyfills" target="_blank">
+				<picture>
+					<source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/github/last-commit/DependencyCodeEditorLand/RolldownPluginNodePolyfills?label=Update&color=black&labelColor=black&logoColor=white&logoWidth=0" />
+					<source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/github/last-commit/DependencyCodeEditorLand/RolldownPluginNodePolyfills?label=Update&color=white&labelColor=white&logoColor=black&logoWidth=0" />
+					<img src="https://img.shields.io/github/last-commit/DependencyCodeEditorLand/RolldownPluginNodePolyfills?label=Update&color=black&labelColor=black&logoColor=white&logoWidth=0" alt="Update" title="Update" />
+				</picture>
+			</a>
+			<br />
+			<a href="https://GitHub.Com/DependencyCodeEditorLand/RolldownPluginNodePolyfills" target="_blank">
+				<picture>
+					<source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/github/issues/DependencyCodeEditorLand/RolldownPluginNodePolyfills?label=Issue&color=black&labelColor=black&logoColor=white&logoWidth=0" />
+					<source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/github/issues/DependencyCodeEditorLand/RolldownPluginNodePolyfills?label=Issue&color=white&labelColor=white&logoColor=black&logoWidth=0" />
+					<img src="https://img.shields.io/github/issues/DependencyCodeEditorLand/RolldownPluginNodePolyfills?label=Issue&color=black&labelColor=black&logoColor=white&logoWidth=0" alt="Issue" title="Issue" />
+				</picture>
+			</a>
+			<br />
+		</td>
+		<td valign="top" colspan="1">
+			<a href="https://GitHub.Com/DependencyCodeEditorLand/RolldownPluginNodePolyfills" target="_blank">
+				<picture>
+					<source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/github/stars/DependencyCodeEditorLand/RolldownPluginNodePolyfills?style=flat&label=Star&logo=github&color=black&labelColor=black&logoColor=white&logoWidth=0" />
+					<source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/github/stars/DependencyCodeEditorLand/RolldownPluginNodePolyfills?style=flat&label=Star&logo=github&color=white&labelColor=white&logoColor=black&logoWidth=0" />
+					<img src="https://img.shields.io/github/stars/DependencyCodeEditorLand/RolldownPluginNodePolyfills?style=flat&label=Star&logo=github&color=black&labelColor=black&logoColor=white&logoWidth=0" alt="Star" />
+				</picture>
+			</a>
+			<br />
+			<a href="https://GitHub.Com/DependencyCodeEditorLand/RolldownPluginNodePolyfills" target="_blank">
+				<picture>
+					<source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/github/downloads/DependencyCodeEditorLand/RolldownPluginNodePolyfills/total?label=Download&color=black&labelColor=black&logoColor=white&logoWidth=0" />
+					<source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/github/downloads/DependencyCodeEditorLand/RolldownPluginNodePolyfills/total?label=Download&color=white&labelColor=white&logoColor=black&logoWidth=0" />
+					<img src="https://img.shields.io/github/downloads/DependencyCodeEditorLand/RolldownPluginNodePolyfills/total?label=Download&color=black&labelColor=black&logoColor=white&logoWidth=0" alt="Download" title="Download" />
+				</picture>
+			</a>
+			<br />
+			<a href="https://GitHub.Com/DependencyCodeEditorLand/RolldownPluginNodePolyfills" target="_blank">
+				<b>
+					RolldownPluginNodePolyfills&#x2001;📦
+				</b>
+			</a>
+		</td>
+	</tr>
+	<tr>
+		<td valign="top" colspan="1">
+			<a href="https://GitHub.Com/DependencyCodeEditorLand/RolldownStarterStackblitz" target="_blank">
+				<picture>
+					<source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/github/last-commit/DependencyCodeEditorLand/RolldownStarterStackblitz?label=Update&color=black&labelColor=black&logoColor=white&logoWidth=0" />
+					<source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/github/last-commit/DependencyCodeEditorLand/RolldownStarterStackblitz?label=Update&color=white&labelColor=white&logoColor=black&logoWidth=0" />
+					<img src="https://img.shields.io/github/last-commit/DependencyCodeEditorLand/RolldownStarterStackblitz?label=Update&color=black&labelColor=black&logoColor=white&logoWidth=0" alt="Update" title="Update" />
+				</picture>
+			</a>
+			<br />
+			<a href="https://GitHub.Com/DependencyCodeEditorLand/RolldownStarterStackblitz" target="_blank">
+				<picture>
+					<source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/github/issues/DependencyCodeEditorLand/RolldownStarterStackblitz?label=Issue&color=black&labelColor=black&logoColor=white&logoWidth=0" />
+					<source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/github/issues/DependencyCodeEditorLand/RolldownStarterStackblitz?label=Issue&color=white&labelColor=white&logoColor=black&logoWidth=0" />
+					<img src="https://img.shields.io/github/issues/DependencyCodeEditorLand/RolldownStarterStackblitz?label=Issue&color=black&labelColor=black&logoColor=white&logoWidth=0" alt="Issue" title="Issue" />
+				</picture>
+			</a>
+			<br />
+		</td>
+		<td valign="top" colspan="1">
+			<a href="https://GitHub.Com/DependencyCodeEditorLand/RolldownStarterStackblitz" target="_blank">
+				<picture>
+					<source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/github/stars/DependencyCodeEditorLand/RolldownStarterStackblitz?style=flat&label=Star&logo=github&color=black&labelColor=black&logoColor=white&logoWidth=0" />
+					<source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/github/stars/DependencyCodeEditorLand/RolldownStarterStackblitz?style=flat&label=Star&logo=github&color=white&labelColor=white&logoColor=black&logoWidth=0" />
+					<img src="https://img.shields.io/github/stars/DependencyCodeEditorLand/RolldownStarterStackblitz?style=flat&label=Star&logo=github&color=black&labelColor=black&logoColor=white&logoWidth=0" alt="Star" />
+				</picture>
+			</a>
+			<br />
+			<a href="https://GitHub.Com/DependencyCodeEditorLand/RolldownStarterStackblitz" target="_blank">
+				<picture>
+					<source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/github/downloads/DependencyCodeEditorLand/RolldownStarterStackblitz/total?label=Download&color=black&labelColor=black&logoColor=white&logoWidth=0" />
+					<source media="(prefers-color-scheme: light)" srcset="https://img.shields.io/github/downloads/DependencyCodeEditorLand/RolldownStarterStackblitz/total?label=Download&color=white&labelColor=white&logoColor=black&logoWidth=0" />
+					<img src="https://img.shields.io/github/downloads/DependencyCodeEditorLand/RolldownStarterStackblitz/total?label=Download&color=black&labelColor=black&logoColor=white&logoWidth=0" alt="Download" title="Download" />
+				</picture>
+			</a>
+			<br />
+			<a href="https://GitHub.Com/DependencyCodeEditorLand/RolldownStarterStackblitz" target="_blank">
+				<b>
+					RolldownStarterStackblitz&#x2001;📦
+				</b>
+			</a>
+		</td>
+		<td valign="top" colspan="2"></td>
+	</tr>
+</table>
 
-## Funding
+## Funding & Acknowledgements&#x2001;🙏🏻
+
+**Land**&#x2001;🏞️ is proud to be an open-source endeavor. Our journey is
+significantly supported by the organizations and projects that believe in the
+future of open-source software.
 
 This project is funded through
-[NGI0 Commons Fund](https://nlnet.nl/commonsfund), a fund established by
-[NLnet](https://nlnet.nl) with financial support from the European Commission's
+[NGI0 Commons Fund](https://NLnet.NL/commonsfund), a fund established by
+[NLnet](https://NLnet.NL) with financial support from the European Commission's
 [Next Generation Internet](https://ngi.eu) program. Learn more at the
-[NLnet project page](https://nlnet.nl/project/Land).
+[NLnet project page](https://NLnet.NL/project/Land).
 
-| Land                                                                                                                                                   | PlayForm                                                                                                                                                    | NLnet                                                                                         | NGI0 Commons Fund                                                                                                                                    |
-| ------------------------------------------------------------------------------------------------------------------------------------------------------ | ----------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------- |
-| [<img src="https://raw.githubusercontent.com/CodeEditorLand/Asset/refs/heads/Current/Logo/Land.svg" height="80px" alt="Land"  />](https://editor.land) | [<img src="https://raw.githubusercontent.com/PlayForm/Asset/refs/heads/Current/Logo/PlayForm.svg" height="80px" alt="PlayForm"  />](https://PlayForm.Cloud) | [<img width="240px" src="https://nlnet.nl/logo/banner.svg" alt="NLnet"  />](https://nlnet.nl) | [<img width="240px" src="https://nlnet.nl/image/logos/NGI0CommonsFund_tag_black_mono.svg" alt="NGI0 Commons Fund"  />](https://nlnet.nl/commonsfund) |
+<table>
+	<thead>
+		<tr>
+			<th align="left">
+				<strong>
+					Land
+				</strong>
+			</th>
+			<th align="left">
+				<strong>
+					PlayForm
+				</strong>
+			</th>
+			<th align="left">
+				<strong>
+					NLnet
+				</strong>
+			</th>
+			<th align="left">
+				<strong>
+					NGI0 Commons Fund
+				</strong>
+			</th>
+		</tr>
+	</thead>
+	<tbody>
+		<tr>
+			<td align="left" valign="middle">
+				<a href="https://editor.land">
+					<img width="60" src="https://raw.githubusercontent.com/CodeEditorLand/Asset/refs/heads/Current/Logo/Land.svg" alt="Land" />
+				</a>
+			</td>
+			<td align="left" valign="middle">
+				<a href="https://PlayForm.Cloud">
+					<img width="76" src="https://raw.githubusercontent.com/PlayForm/Asset/refs/heads/Current/Logo/PlayForm.svg" alt="PlayForm" />
+				</a>
+			</td>
+			<td align="left" valign="middle">
+				<a href="https://NLnet.NL">
+					<img width="240" src="https://NLnet.NL/logo/banner.svg" alt="NLnet" />
+				</a>
+			</td>
+			<td align="left" valign="middle">
+				<a href="https://NLnet.NL/commonsfund">
+					<img width="240" src="https://NLnet.NL/image/logos/NGI0CommonsFund_tag_black_mono.svg" alt="NGI0 Commons Fund" />
+				</a>
+			</td>
+		</tr>
+	</tbody>
+</table>
+
+---
+
+**Project Maintainers:** Source Open
+([Source/Open@Editor.Land](mailto:Source/Open@Editor.Land)) |
+[GitHub Repository](https://GitHub.Com/DependencyCodeEditorLand/DependencyRolldownDependency) |
+[Report an Issue](https://GitHub.Com/DependencyCodeEditorLand/DependencyRolldownDependency/issues)
