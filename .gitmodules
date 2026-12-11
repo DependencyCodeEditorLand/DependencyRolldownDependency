@@ -1,5 +1,29 @@
+[submodule "BenchmarkResultsStorage"]
+	path = BenchmarkResultsStorage
+	url = ssh://git@github.com/CodeEditorLand/BenchmarkResultsStorage.git
+	ignore = all
+	branch = Integration
+
+[submodule "Metric"]
+	path = Metric
+	url = ssh://git@github.com/CodeEditorLand/Metric.git
+	ignore = all
+	branch = Integration
+
 [submodule "Rolldown"]
 	path = Rolldown
 	url = ssh://git@github.com/DependencyCodeEditorLand/Rolldown.git
+	ignore = all
+	branch = Integration
+
+[submodule "RolldownPluginNodePolyfills"]
+	path = RolldownPluginNodePolyfills
+	url = ssh://git@github.com/CodeEditorLand/RolldownPluginNodePolyfills.git
+	ignore = all
+	branch = Integration
+
+[submodule "RolldownStarterStackblitz"]
+	path = RolldownStarterStackblitz
+	url = ssh://git@github.com/CodeEditorLand/RolldownStarterStackblitz.git
 	ignore = all
 	branch = Integration
